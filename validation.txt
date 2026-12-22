@@ -1,0 +1,6 @@
+2024 f18c3c3566a790fe9c582c3a504206555c2ad40bb6b73462b4b7c38dc25b88e5
+2024 paired SE, Taylor and stratified jackknife 0.0029604176322138 0.0029710666654202775
+2024 independent H1, H2, H3 and prevalence checks passed
+2025 712953acfb6085c2bdd23e2e98ed8affa5eea44c8c864f3866ff5bb5ba421cde
+2025 paired SE, Taylor and stratified jackknife 0.0032015197965918 0.003215314871897174
+2025 independent H1, H2, H3 and prevalence checks passed
