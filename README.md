@@ -49,4 +49,4 @@ results/estimates_YEAR.csv contains unweighted domain n, weighted proportions or
 
 ## Disclosure
 
-Exploratory, unreviewed analysis. OpenAI ChatGPT assisted with design, coding, analysis and writing. This repository presents the survey study only. No institutional endorsement is implied.
+Exploratory, unreviewed analysis. This repository presents the survey study only. No institutional endorsement is implied.
